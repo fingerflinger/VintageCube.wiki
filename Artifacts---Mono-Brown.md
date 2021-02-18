@@ -34,7 +34,7 @@ Urza is one of the best payoffs for being in this deck. He filters your colorles
 Golos is himself an artifact, but more importantly fetches your Tolarian Academy or Mishra's Workshop, which is huge value
 
 ### Payoffs
-What are you doing with all of that bodacious mana? One of these, or whatever. It doesn't really matter. Hardcasting Eldrazi is great style, though. Note however, that many builds of this deck will still be unable to cast Emrakul. To get into Eldrazi range Tolarian Academy is almost a requirement. Wurmcoil Engine and Karn, Liberated will still do the job.
+What are you doing with all of that bodacious mana? One of these, or whatever. It doesn't really matter. Hardcasting Eldrazi is great style, though. Note however, that many builds of this deck will still be unable to cast Emrakul. To get into Eldrazi range Tolarian Academy is almost a requirement. Wurmcoil Engine and Karn Liberated will still do the job.
 
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/0/6/067fac91-2483-4678-b86a-2c54a3a480cf.jpg?1562700832" alt="Kozilek, Butcher of Truth" width=200>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/3/e/3e4bd552-e629-41a4-868f-d656187317b7.jpg?1562636418" alt="Sundering Titan" width=200>
@@ -50,6 +50,13 @@ Armageddon works here because most of your mana will be in artifact form. As a c
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/7/c/7c353e83-4b63-4bc6-b029-273d2eca1f75.jpg?1560483464" alt="Upheaval" width=200>
 <br>
 A classic. Float all of your mana, slam an Upheaval and then replay all of your permanents while you opponent reaches for the concede button
+
+### Draft Strategy
+The key cards that get me into this archetype are Tolarian Academy, Mishra's Workshop, Tinker. However, I don't think it's usually correct to pick Tolarian Academy or Workshop too early. If I already have a large number of artifacts that could go in the same deck, then I'll be willing to take Academy pick 4ish, and maybe pick 5 for Workshop, although I'd rather wheel it.
+
+Another pitfall is jamming a bunch of artifacts into the deck that don't stand on their own. Jitte is a great card, but if your only creatures are 6 drops, then it's mostly just a dead draw.
+
+I'd like to have at least 10 cheap artifacts to go with my Academy and similar for Workshop. With Workshop you'd also like colorless artifacts in the 6-7 drop range that you can ramp out quick. Note that Workshop cannot be used to activate abilities.
 
 ### Weaknesses
 Most of this deck is mana sources, which means flood is a real problem. Blue pairs well with this archetype because it has the card draw to find you action. Also be willing to take aggressive mulligans. You can characterize certain certain mana rocks as card advantage, in a sense. For example, Worn Powerstone comes down on Turn 3 and grants you 2 "land drops" in a single card. Or Ancient Tomb counts as 2 lands in a certain sense. Point is, sometimes a mulligan is warranted, depending on the matchup.
