@@ -20,7 +20,7 @@ The line you take is:
 2. Its shuffle effect will go on the stack. In response, you cast your Shallow Grave
 3. Attack and win the game
 
-Be aware, these instant speed spells need to effectively win the game, because your creature go away at end-of-turn. You can use Dark Ritual to turn one Shallow Grave Emrakul and hit your opponent down to 5 life, but they have a full grip and you spent 4 cards, so it's a very risky line.
+Be aware, these instant speed spells need to effectively win the game, because your creature goes away at end-of-turn. You can use Dark Ritual to turn one Shallow Grave Emrakul and hit your opponent down to 5 life, but they have a full grip and you spent 4 cards, so it's a very risky line.
 
 ## Draft Strategy
 
