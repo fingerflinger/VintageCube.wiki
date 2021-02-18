@@ -37,6 +37,6 @@ There are two build of this deck: the all-in hyper fast combo deck, and the cont
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/7/b/7bece9c5-1a2f-44e1-b7f4-9498da558bc8.jpg?1547515401" alt="Containment Priest" width=200>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/a/c/acdc31d5-6726-453e-94e0-69d2fe9447af.jpg?1593095641" alt="Brain Maggot" width=200>
 <br>
-The combo itself is card disadvantage, spending around 3 cards to cheat out a game-ending threat. If you can answer the threat, they are suddenly way behind. Good tech to bring in are hate cards like Containment Priest, tax effects like Thalia, hand disruption or free counter spells like Daze and Force of Will. If you can pick off the Reanimate, their hand might literally be just Thoughtseize and a 9 drop.
+The combo itself is card disadvantage, spending possibly 3 cards to cheat out a game-ending threat. If you can answer the threat, they are suddenly way behind. Good tech to bring in are hate cards like Containment Priest, tax effects like Thalia, hand disruption or free counter spells like Daze and Force of Will. If you can pick off the Reanimate, their hand might literally be just Thoughtseize and a 9 drop.
 
 The control shell is more resilient, because it plays a normal control game that can threaten win the game suddenly out of nowhere. Disrupting the combo is still important, but you also need to pressure them or they will win anyway
