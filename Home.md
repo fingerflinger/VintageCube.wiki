@@ -127,7 +127,7 @@ Examples:
 ### Storm
 ### Doomsday
 ### Kiki-Twin Combo
-### Reanimator[Reanimator](https://github.com/fingerflinger/VintageCube/wiki/Reanimator)
+### [Reanimator](https://github.com/fingerflinger/VintageCube/wiki/Reanimator)
 ### Mono Red Aggro
 ### Mono White Aggro
 ### Blue Control
