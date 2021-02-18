@@ -127,7 +127,7 @@ Examples:
 ### Kiki-Twin Combo
 ### [Reanimator](https://github.com/fingerflinger/VintageCube/wiki/Reanimator)
 ### Mono Red Aggro
-### Mono White Aggro
+### [Mono White](https://github.com/fingerflinger/VintageCube/wiki/mono-white)
 ### Blue Control
 ### Sneak Attack
 ### Lands
