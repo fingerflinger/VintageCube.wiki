@@ -28,4 +28,12 @@ Be aware, these instant speed spells need to effectively win the game, because y
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/7/1/7125336c-4c2d-47a0-8caf-b755f4954176.jpg?1593813327" alt="Liliana of the Veil" width=200>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/2/0/20d3b541-40aa-469e-be97-20496a7632d4.jpg?1562701875" alt="Enclave Cryptologist" width=200>
 <br>
-A late Entomb is the best signal that this archetype is open. However, I'll often start off by taking just good Blue and Black cards in a control shell. At some point, you realize you have enough of the pieces incidentally and you can move in for real. Good flexible spells that let you pivot into the combo are Collective Brutality, Liliana and Thoughtseize for discard outlets, and creatures that are realistically castable as control finishers aside from the combo. Grave Titan, Myr Battlesphere, Sundering Titan. Once you are in the archetype, you can pick up the dedicated reanimation targets with more confidence
+A late Entomb is the best signal that this archetype is open. However, I'll often start off by taking just good Blue and Black cards in a control shell. At some point, you realize you have enough of the pieces incidentally and you can move in for real. Good flexible spells that let you pivot into the combo are Collective Brutality, Liliana and Thoughtseize for discard outlets, and creatures that are realistically castable as control finishers aside from the combo. Grave Titan, Myr Battlesphere, Sundering Titan. Once you are in the archetype, you can pick up the dedicated reanimation targets with more confidence.
+
+## Playing Against this Deck
+
+There are two build of this deck: the all-in hyper fast combo deck, and the control-shell.
+
+The combo itself is card disadvantage, spending around 3 cards to cheat out a game-ending threat. If you can answer the threat, they are suddenly way behind. Good tech to bring in against the combo are hate cards like Containment Priest, tax effects like Thalia, hand disruption or free counter spells like Daze and Force of Will. If you can pick off the Reanimate, their hand might literally be just Thoughtseize and a 9 drop.
+
+The control shell is more resilient, because it plays a normal control game that can threaten win the game suddenly out of nowhere. Disrupting the combo is still important, but you also need to pressure them or they will win anyway
