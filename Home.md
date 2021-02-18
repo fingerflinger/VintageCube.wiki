@@ -121,8 +121,6 @@ Examples:
 
 ### Tinker
 ### Mono Green
-### Opposition
-### Upheaval
 ### Big Mana
 ### Storm
 ### Doomsday
