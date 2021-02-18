@@ -1,4 +1,4 @@
-Maybe you've opened some power and to stay flexible you took a few colorless cards like Golos or Signets. You might be interested in Mona Bronw, aka the artifacts deck.
+Maybe you've opened some power and to stay flexible you took a few colorless cards like Golos or Signets. You might be interested in Mono Brown, aka the artifacts deck.
 
 ## Characteristics:
 - Typically paired with a light splash in Blue or White, sometimes Red or Black, almost never Green. This splash will help shore up weaknesses of your deck such as early interaction or card selection
