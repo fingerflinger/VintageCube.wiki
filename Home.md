@@ -117,7 +117,7 @@ Examples:
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/8/4/84d885c0-5271-4ba0-8d63-fa3f72693399.jpg?1562921848" alt="Exhume" width="200"/>
 
 ## Archetype Breakdowns
-### [Artifacts / Mono Brown](https://github.com/fingerflinger/VintageCube/wiki/Artifacts---Mono-Brown)
+### [Artifacts / Mono Brown](https://github.com/fingerflinger/VintageCube/wiki/Mono-Brown)
 
 ### Tinker
 ### Mono Green
