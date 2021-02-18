@@ -127,7 +127,7 @@ Examples:
 ### Storm
 ### Doomsday
 ### Kiki-Twin Combo
-### Reanimator
+### Reanimator[Reanimator](https://github.com/fingerflinger/VintageCube/wiki/Reanimator)
 ### Mono Red Aggro
 ### Mono White Aggro
 ### Blue Control
@@ -137,12 +137,14 @@ Examples:
 ### Midrange
 
 ## Single Cards and Combos
+### Power
+### Time Walk
 ### Brain in a Jar
 ### Dream Halls
 ### Wheels
 ### Persist Combo
 ### Walking Ballista - Heliod
-### Bolas' Citadel - Top
+### Citadel - Top
 ### Goblin Welder
 ### Mindslaver
 ### Mind Twist
