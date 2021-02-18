@@ -75,7 +75,6 @@ This is my subjective power ranking for the most powerful cards in the cube
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/d/6/d66f864b-b1bb-4596-93b8-3b4bfe6b1332.jpg?1547516853" alt="Entomb" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/9/9/995486ce-58bb-4753-a812-0ca73ef1a235.jpg?1562880052" alt="Gitaxian Probe" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/1/4/1453f92e-df2d-4789-aa1b-a5b5c51567d4.jpg?1608909344" alt="Preordain" width="200"/>
-<img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/6/c/6ca3457c-4924-4824-8f32-7f4a12d2e2ea.jpg?1575842318" alt="Serum Visions" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/9/1/91382955-bcfc-4fb6-8cce-dc107e5b4c32.jpg?1592710610" alt="Ponder" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/3/0/3003d481-1b52-4aa9-bbdc-e948fbc8d49d.jpg?1568580404" alt="Sylvan Library" width="200"/>
 
@@ -83,6 +82,7 @@ This is my subjective power ranking for the most powerful cards in the cube
 * Other Fetch Lands or Shock Lands
 
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/c/9/c90e7c13-d73d-421a-b2cc-4ff7fde05af7.jpg?1580013947" alt="Fact or Fiction" width="200"/>
+<img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/6/c/6ca3457c-4924-4824-8f32-7f4a12d2e2ea.jpg?1575842318" alt="Serum Visions" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/0/7/07a3d9e8-8597-498b-869c-cff79e0df516.jpg?1562730952" alt="Karn, Scion of Urza" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/0/9/09516d3d-e6c2-4359-af2a-a4aa244ca033.jpg?1562896955" alt="Glen Elendra Archmage" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/5/a/5a064d8f-8ac5-43ae-82ce-84e99f8bb0d7.jpg?1541002900" alt="Izzet Signet" width="200"/>
