@@ -45,11 +45,11 @@ What are you doing with all of that bodacious mana? One of these, or whatever. I
 ### Spice
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/5/e/5e3f9b44-7440-4d48-84ba-b5d55e836497.jpg?1562914090" alt="Armageddon" width=200>
 <br>
-Armageddon works here because most of your mana will be in artifact form. As a corollary, your opponents mana will be land-based, since you have all the artifacts (Green excepted)
+Armageddon works here because most of your mana will be in artifact form. As a corollary, your opponent's mana will be land-based, since you have all the artifacts (Green excepted)
 <br>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/7/c/7c353e83-4b63-4bc6-b029-273d2eca1f75.jpg?1560483464" alt="Upheaval" width=200>
 <br>
-A classic. Float all of your mana, slam an Upheaval and then replay all of your permanents while you opponent reaches for the concede button
+A classic. Float all of your mana, slam an Upheaval and then replay all of your permanents while your opponent reaches for the concede button
 
 ### Draft Strategy
 The key cards that get me into this archetype are Tolarian Academy, Mishra's Workshop, Tinker. However, I don't think it's usually correct to pick Tolarian Academy or Workshop too early. If I already have a large number of artifacts that could go in the same deck, then I'll be willing to take Academy pick 4ish, and maybe pick 5 for Workshop, although I'd rather wheel it.
