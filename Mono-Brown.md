@@ -58,3 +58,9 @@ I'd like to have at least 10 cheap artifacts to go with my Academy and similar f
 
 ### Weaknesses
 Most of this deck is mana sources, which means flood is a real problem. Blue pairs well with this archetype because it has the card draw to find you action. Also be willing to take aggressive mulligans. You can characterize certain certain mana rocks as card advantage, in a sense. For example, Worn Powerstone comes down on Turn 3 and grants you 2 "land drops" in a single card. Or Ancient Tomb counts as 2 lands in a certain sense. Point is, sometimes a mulligan is warranted, depending on the matchup.
+
+### Playing Against this Deck
+<img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/6/c/6cc73d16-5ed7-4104-91f6-0997a2080e2e.jpg?1572490345" alt="Embereth Shieldbreaker" width=200>
+<img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/1/b/1bbde9d9-1723-4f26-8700-63c459ac80cb.jpg?1584575792" alt="Thalia, Guardian of Thraben" width=200>
+<br>
+You likely can't race them on mana, so try to disrupt their plays. If they build out a big board or a card advantage engine like Urza or Karn, it will be a tough battle. But because so much of the deck is mana sources, countering their big threat could give you the time needed to win while they flood. Thalia is exceptional against this deck, as is artifact hate to kill a Signet or Wasteland for Academy. They will often keep a land-light hand, depending on artifact mana instead. If you can prevent them from bridging the gap between mana rocks, it's totally backbreaking
