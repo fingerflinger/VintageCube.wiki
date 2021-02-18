@@ -27,3 +27,8 @@ You can supplement this deck with a splash into blue or black for disruption. Ch
 If you get pushed off of this deck, you can off ramp into White-Blue control pretty reliably. Planning for this situation is why I'll prioritize colorless cards slightly ahead of the white creatures early in the draft. I'm looking to wheel many of the 1s and 2s, because no other decks will want to play them.
 
 This deck will run fast mana like Mana Vault and Chrome Mox, but typically not Signets, unless you need to ramp up to 5 or 6 mana
+
+### Playing Against Mono White
+You cannot durdle against this deck because it can lock you out of the game. You'll bring in an anti-creature package with Wraths and targeted removal, but you'll also bring in some blockers to slow down their aggression. If you can prevent them from attacking for a couple of turns, their gameplan falls apart. You just need to keep hitting land drops, and can take over in the late game. Also, they always have Mana Tithe ;)
+
+If you've seen Strip Mine or Wasteland or Port, be willing to keep a land heavy hand, but there is a limit to how much you can play around these spells. You don't need to win on card quality, typically, so can you consider cutting a splash color to improve your deck's consistency. As long as you make it to the late game, you can cobble together a win
