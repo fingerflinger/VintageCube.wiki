@@ -1,5 +1,3 @@
-# Mono Brown
-
 Maybe you've opened some power and to stay flexible you took a few colorless cards like Golos or Signets. You might be interested in Mona Bronw, aka the artifacts deck.
 
 ## Characteristics:
