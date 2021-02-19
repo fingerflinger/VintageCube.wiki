@@ -5,7 +5,25 @@
 
 Draw 7 effects are incredibly powerful, and when the card quality is very high, as in Vintage Cube, it's effectively a win the game button. But it takes a little bit of work to break the symmetry and understand how to use them effectively.
 
-These huge draw spells are the backbone of certain combo decks that need a critical mass of material, like Storm. But more commonly, it's the late game, and you're just looking for any action cards to close it out. I'm just going to outline a couple of different lines of play with these cards to demonstrate their power and versatility.
+These huge draw spells are the backbone of certain combo decks that need a critical mass of material, like Storm. But more commonly, it's the late game, and you're just looking for any action cards to close it out.
+
+Fundamentally, Wheels are best used:
+- When you have a mana advantage
+- To find a specific card
+- To get enough raw material to finish the game
+- To keep a combo going
+
+There are also a few niche applications:
+<br>
+<img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/4/9/49bb0ad3-1082-41f1-82a4-52a4006cc9b6.jpg?1576382157" alt="Leovold, Emissary of Trest" width=200>
+<img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/b/f/bf4b9a8a-b42a-46fb-b0d0-9cf800f63c8a.jpg?1574767844" alt="Emry, Lurker of the Loch" width=200>
+<img arc="https://c1.scryfall.com/file/scryfall-cards/normal/front/4/c/4cbdacc1-7a1b-4633-85f5-eb50c2bf406d.jpg?1593813139" alt="Snapcaster Mage" width=200>
+<br>
+- Combo with Leovold to break the symmetry
+- To remove a specific card from your opponent's hand or graveyard. Say you opponent discards Griselbrand on turn 2. Good time to fire off a Timetwister...
+- Mill out your opponent by doing something like recur Memory Jar with Emry, or Wheel of Fortune>Snapcaster>Wheel of Fortune to mill both players for 14.
+
+I'm just going to outline a couple of different lines of play with these cards to demonstrate their power and versatility.
 
 ## Early Game Reset
 Let's say you're on the draw and your hand looks like this. Your opponent snap keeps 7, what should you do?
