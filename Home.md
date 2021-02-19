@@ -139,7 +139,7 @@ Examples:
 ### Time Walk
 ### Brain in a Jar
 ### Dream Halls
-### Wheels
+### [Wheels](https://github.com/fingerflinger/VintageCube/wiki/Wheels)
 ### Persist Combo
 ### Walking Ballista - Heliod
 ### Citadel - Top
