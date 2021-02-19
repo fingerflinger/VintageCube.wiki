@@ -1,13 +1,14 @@
+Draw 7 effects are incredibly powerful, and when the card quality is very high, as in Vintage Cube, it's effectively a win the game button. But it takes a little bit of work to break the symmetry and understand how to use them effectively.
+
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/2/5/2597050f-6b1b-474e-aa16-33fd154628ca.jpg?1562902580" alt="Wheel of Fortune" width=200>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/f/b/fbee1e10-0b8c-44ea-b0e5-44cdd0bfcd76.jpg?1567181562" alt="Timetwister" width=200>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/f/3/f3d62dbd-63db-4ac9-950f-9852627f23f2.jpg?1562946525" alt="Time Spiral" width=200>
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/3/7/37dbe1a3-3c44-452b-9fb9-37f5d793d0b5.jpg?1567827431" alt="Memory Jar" width=200>
-
-Draw 7 effects are incredibly powerful, and when the card quality is very high, as in Vintage Cube, it's effectively a win the game button. But it takes a little bit of work to break the symmetry and understand how to use them effectively.
-
+<br>
 These huge draw spells are the backbone of certain combo decks that need a critical mass of material, like Storm. But more commonly, it's the late game, and you're just looking for any action cards to close it out.
 
 Fundamentally, Wheels are best used:
+- When you can play additional spells after the draw 7 resolves. "Wheel of Fortune, Go" is very bad when your opponent has mana to spend
 - When you have a mana advantage
 - To find a specific card
 - To get enough raw material to finish the game
