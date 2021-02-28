@@ -135,7 +135,7 @@ Examples:
 ### Midrange
 
 ## Single Cards and Combos
-### Power
+### [Power](https://github.com/fingerflinger/VintageCube/wiki/Power)
 ### Time Walk
 ### Brain in a Jar
 ### Dream Halls
