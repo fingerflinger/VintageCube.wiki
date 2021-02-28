@@ -56,7 +56,7 @@ Even though it's not part of the club, Sol Ring is generally considered the best
 Mana Drain is just better Counterspell, but it is MUCH better and you should take it aggressively. Counter their 3 drop play a 6 drop is going to win the game 80% of the time.
 
 **Mana Crypt**<br>
-Mana Crypt is the interesting one to discuss because there are times when you would take this over an off-color Mox, perhaps in an aggro deck or heavy artifact deck. Or where your curve is especially heavy in 4-drops but the color requirements are less severe. It's worth thinking about having a way to get it off the battlefield in a control shell because the life loss will kill you if you don't win quickly.
+Mana Crypt is the interesting one to discuss because there are times when you would take this over an off-color Mox, perhaps in an aggro deck or heavy artifact deck. Or where your curve is especially heavy in 4-drops but the color requirements are less severe. It's worth thinking about having a way to get it off the battlefield in a control shell because the life loss will kill you if you don't win quickly. For that reason, you will typically keep it in hand until you need the mana.
 
 # Format Implications
 In a 360 cube, on average, every player will have 1 piece of power. So you should build a deck that is prepared to encounter it. 
@@ -68,6 +68,10 @@ The Power 9 are really what make Vintage Cube so fast and tempo dominant. So I'l
 Artifact removal is much better than in a typical limited set. If possible, you're going to want access to some artifact interaction. For destroying mana rocks like this, you're looking to get a 2 for 1. Oblivion Ring on Sol Ring can be fine if opponent is stuck on lands, but it's worlds worse than also getting a body in play because it's kind of like giving your opponent a 3 mana Time Walk.
 
 And of course, as the game goes late, you care less about their mana, since you both have so many lands by then. So basically, spending an entire card on their mana requires a specific reason, e.g. if you know their hand and are trying to keep them off of a specific play that you can't beat.
+
+You'll often hold your 0-cost mana rocks in hand until the turn where you need that acceleration, both in order to conceal information from your opponent and to limit exposure to artifact removal. You'll primarily be worried about this against Red and Green. Against Black, you need to be playing around hand disruption.
+
+On another note; it's generally incorrect to counter the mana acceleration itself. Save countermagic for the ramp target. The reason is that you're trading 1:1 for cards, but generally trading DOWN on mana. You'd rather pick off the 6 mana they spend after the ramp spell than the 0-2 mana they spent ramping.
 
 <img src="https://c1.scryfall.com/file/scryfall-cards/large/front/1/0/10158a5e-5a03-41ab-85d2-0907ccf32c9b.jpg?1580015027" alt="Dack Fayden" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/large/front/1/c/1c4a25f0-2929-4404-9ce5-bcd4715f90a5.jpg?1611966393" alt="Reclamation Sage" width="200"/>
