@@ -50,7 +50,10 @@ Thousand Year Storm, copy Ancestral n times, mill your opponent for lethal
 <img src="https://c1.scryfall.com/file/scryfall-cards/normal/front/0/c/0cb33b46-4d1b-4f97-bfdc-d815aee111da.jpg?1580015219" alt="Mana Crypt" width="200"/>
 
 **Sol Ring**<br>
-Even though it's not part of the club, Sol Ring is generally considered the best card in Vintage Cube. Black Lotus is very close, and there are some considerations for certain decks but you'll be happy with either. Mana Drain is just better Counterspell, but it is MUCH better and you should take it aggressively. Counter their 3 drop play a 6 drop is going to win the game 80% of the time.
+Even though it's not part of the club, Sol Ring is generally considered the best card in Vintage Cube. Black Lotus is very close, and there are some considerations for certain decks but you'll be happy with either. 
+
+**Mana Drain**<br>
+Mana Drain is just better Counterspell, but it is MUCH better and you should take it aggressively. Counter their 3 drop play a 6 drop is going to win the game 80% of the time.
 
 **Mana Crypt**<br>
 Mana Crypt is the interesting one to discuss because there are times when you would take this over an off-color Mox, perhaps in an aggro deck or heavy artifact deck. Or where your curve is especially heavy in 4-drops but the color requirements are less severe. It's worth thinking about having a way to get it off the battlefield in a control shell because the life loss will kill you if you don't win quickly.
