@@ -58,6 +58,9 @@ Mana Crypt is the interesting one to discuss because there are times when you wo
 # Format Implications
 In a 360 cube, on average, every player will have 1 piece of power. So you should build a deck that is prepared to encounter it. 
 
+**Format Speed**<br>
+The Power 9 are really what make Vintage Cube so fast and tempo dominant. So I'll reiterate that interacting with your opponent's gameplan is crucial. Cheap counterspells and hand disruption are your first line of defense!
+
 **Artifact Removal**<br>
 Artifact removal is much better than in a typical limited set. If possible, you're going to want access to some artifact interaction. For destroying mana rocks like this, you're looking to get a 2 for 1. Oblivion Ring on Sol Ring can be fine if opponent is stuck on lands, but it's worlds worse than also getting a body in play because it's kind of like giving your opponent a 3 mana Time Walk. And of course, as the game goes late, you care less about their mana, since you both have so many lands by then. So basically, spending an entire card on their mana requires a specific reason, e.g. if you know their hand and are trying to keep them off of a specific play that you can't beat.
 
@@ -66,6 +69,3 @@ Artifact removal is much better than in a typical limited set. If possible, you'
 <img src="https://c1.scryfall.com/file/scryfall-cards/large/front/6/c/6cc73d16-5ed7-4104-91f6-0997a2080e2e.jpg?1572490345" alt="Embereth Shieldbreaker" width="200"/>
 <br>
 Dack Fayden is the premium choice and a very high pick.
-
-**Format Speed**<br>
-The Power 9 are really what make Vintage Cube so fast and tempo dominant. So I'll reiterate that interacting with your opponent's gameplan is crucial. Cheap counterspells and hand disruption are your first line of defense!
