@@ -62,7 +62,9 @@ In a 360 cube, on average, every player will have 1 piece of power. So you shoul
 The Power 9 are really what make Vintage Cube so fast and tempo dominant. So I'll reiterate that interacting with your opponent's gameplan is crucial. Cheap counterspells and hand disruption are your first line of defense!
 
 **Artifact Removal**<br>
-Artifact removal is much better than in a typical limited set. If possible, you're going to want access to some artifact interaction. For destroying mana rocks like this, you're looking to get a 2 for 1. Oblivion Ring on Sol Ring can be fine if opponent is stuck on lands, but it's worlds worse than also getting a body in play because it's kind of like giving your opponent a 3 mana Time Walk. And of course, as the game goes late, you care less about their mana, since you both have so many lands by then. So basically, spending an entire card on their mana requires a specific reason, e.g. if you know their hand and are trying to keep them off of a specific play that you can't beat.
+Artifact removal is much better than in a typical limited set. If possible, you're going to want access to some artifact interaction. For destroying mana rocks like this, you're looking to get a 2 for 1. Oblivion Ring on Sol Ring can be fine if opponent is stuck on lands, but it's worlds worse than also getting a body in play because it's kind of like giving your opponent a 3 mana Time Walk.
+
+And of course, as the game goes late, you care less about their mana, since you both have so many lands by then. So basically, spending an entire card on their mana requires a specific reason, e.g. if you know their hand and are trying to keep them off of a specific play that you can't beat.
 
 <img src="https://c1.scryfall.com/file/scryfall-cards/large/front/1/0/10158a5e-5a03-41ab-85d2-0907ccf32c9b.jpg?1580015027" alt="Dack Fayden" width="200"/>
 <img src="https://c1.scryfall.com/file/scryfall-cards/large/front/1/c/1c4a25f0-2929-4404-9ce5-bcd4715f90a5.jpg?1611966393" alt="Reclamation Sage" width="200"/>
