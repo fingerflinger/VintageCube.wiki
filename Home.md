@@ -5,6 +5,7 @@ Vintage Cube is so different from other limited environments, I feel like some d
 - [Card Tiers](https://github.com/fingerflinger/VintageCube/wiki/Home/#card-tiers)
 - [Archetype Breakdowns](https://github.com/fingerflinger/VintageCube/wiki/Home/#archetype-breakdowns)
 - [Single Cards and Combos](https://github.com/fingerflinger/VintageCube/wiki/Home/#single-cards-and-combos)
+- [Hard to interpret cards](https://github.com/fingerflinger/VintageCube/wiki/Home/#hard-to-interpret)
 
 ## Format Speed
 Vintage Cube is one of the fastest formats in Magic. T2 kills are rare but possible. Red Aggro will kill on T4-5 if it doesn't face resistance. Tempo will dominate most games, rather than incremental advantage and grinding out a board position.
@@ -149,3 +150,5 @@ Examples:
 ### Mind Twist
 ### Shelldock Isle
 ### Oath of Druids
+
+## Hard to interpret
