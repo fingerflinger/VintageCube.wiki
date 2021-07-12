@@ -108,7 +108,7 @@ This is my subjective power ranking for the most powerful cards in the cube
 
 
 ### Tier 4 - Filler
-Roleplayers and effects which have enough redundancy in the cube that you do not need to spend a high pick on them
+Roleplayers and effects which have enough redundancy in the cube that you do not need to spend a high pick
 
 Examples:
 
