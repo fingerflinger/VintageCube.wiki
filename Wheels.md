@@ -60,4 +60,4 @@ Here, we get to go Forest>Fastbond>Forest>Mana Vault>Tropical Island>Timetwister
 
 ### Find your outs
 We're on Mono Red, and have pushed opponent's life pretty low, but we're out of creature spells. Opponent is starting to stabilize so the window is closing. We know they are dead to Fireblast if we can find it; time to Wheel.
-Wheels get closer to Demonic Tutor in the late game because your library may be down to 20 or so cards. So especially in a dire spot, it's decent odds to find the card you need. This is true of ones that shuffle your graveyard as well, because much of your deck is on the battlefield as permanents
+Wheels get closer to Demonic Tutor in the late game because your library may be down to 20 or so cards. So especially in a dire spot, it's decent odds to find the card you need. This is true of those that shuffle your graveyard as well, because much of your deck is on the battlefield as permanents
