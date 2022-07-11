@@ -16,7 +16,7 @@ Demonic Tutor helps you find whatever combo piece you are missing. Entomb is by 
 There are two instant speed reanimation spells in the cube, this is important for the Eldrazi that shuffle back in.
 
 The line you take is:
-1. Discard your Blightsteel
+1. Discard your Eldrazi
 2. Its shuffle effect will go on the stack. In response, you cast your Shallow Grave
 3. Attack and win the game
 
