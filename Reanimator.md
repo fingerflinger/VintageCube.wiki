@@ -40,3 +40,7 @@ There are two build of this deck: the all-in hyper fast combo deck, and the cont
 The combo itself is card disadvantage, spending possibly 3 cards to cheat out a game-ending threat. If you can answer the threat, they are suddenly way behind. Good tech to bring in are hate cards like Containment Priest, tax effects like Thalia, hand disruption or free counter spells like Daze and Force of Will. If you can pick off the Reanimate, their hand might literally be just Thoughtseize and a 9 drop.
 
 The control shell is more resilient, because it plays a normal control game that can threaten win the game suddenly out of nowhere. Disrupting the combo is still important, but you also need to pressure them or they will win anyway
+
+## Non-bos
+
+Notably, Progenitus and Blightsteel are both "replacement" effects, so they never actually hit the graveyard. Outside of some very niche circumstances, they cannot be reanimated by the instant speed effects. Effectively the only line I can think of is Elking Blightsteel with Oko to remove its replacement ability, then killing it somehow and reanimating that way. This wouldn't work for Progenitus, obviously.
